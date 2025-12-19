@@ -1,0 +1,27 @@
+interface lightningbrowser {
+    variant request {
+        send(send-request),
+        /// history of lightningbrowser with given node
+        history(string),
+    }
+
+    variant response {
+        send,
+        history(list<lightningbrowser-message>),
+    }
+
+    record send-request {
+        target: string,
+        message: string,
+    }
+
+    record lightningbrowser-message {
+        author: string,
+        content: string,
+    }
+}
+
+world lightningbrowser-template-dot-os-v0 {
+    import lightningbrowser;
+    include process-v1;
+}

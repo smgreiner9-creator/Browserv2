@@ -1,0 +1,15 @@
+[
+    {
+        "process_name": "lightningbrowser-test",
+        "process_wasm_path": "/lightningbrowser-test.wasm",
+        "on_exit": "Restart",
+        "request_networking": false,
+        "request_capabilities": [
+            "lightningbrowser:lightningbrowser:template.os"
+        ],
+        "grant_capabilities": [
+            "lightningbrowser:lightningbrowser:template.os"
+        ],
+        "public": true
+    }
+]

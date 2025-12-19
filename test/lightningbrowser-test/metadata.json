@@ -1,0 +1,21 @@
+{
+    "name": "lightningbrowser Test",
+    "description": "A test for lightningbrowser.",
+    "image": "",
+    "properties": {
+        "package_name": "lightningbrowser-test",
+        "current_version": "0.1.0",
+        "publisher": "template.os",
+        "mirrors": [],
+        "code_hashes": {
+            "0.1.0": ""
+        },
+        "wit_version": 1,
+        "dependencies": [
+            "lightningbrowser:template.os",
+            "tester:sys"
+        ]
+    },
+    "external_url": "",
+    "animation_url": ""
+}

@@ -1,0 +1,16 @@
+[
+    {
+        "process_name": "lightningbrowser",
+        "process_wasm_path": "/lightningbrowser.wasm",
+        "on_exit": "Restart",
+        "request_networking": true,
+        "request_capabilities": [
+            "http-server:distro:sys",
+            "http-client:distro:sys",
+            "vfs:distro:sys",
+            "kv:distro:sys"
+        ],
+        "grant_capabilities": [],
+        "public": true
+    }
+]

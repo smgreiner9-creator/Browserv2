@@ -1,0 +1,5 @@
+world lightningbrowser-test-template-dot-os-v0 {
+    import lightningbrowser;
+    import tester;
+    include process-v1;
+}
